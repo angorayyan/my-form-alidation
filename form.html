@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Validation</title>
+    <link rel="stylesheet" href="form.css">
+    
+</head>
+<body>
+
+     
+
+    <div class="container">
+
+    <form id="form"  onsubmit="return validateForm()">
+
+        <h1>Registration</h1>
+
+    <div class= "input_control">
+        <label for="fullname">Full Name:</label>
+        <input type="text" name="Fullname" id="fullname" placeholder="Enter Your Full Name Here">
+        <div id="nameError" class="error-message"></div>
+    </div>
+
+    <div class= "input_control">
+        <label for="email">Email:</label>
+        <input type="email" name="email" id="email" placeholder="Enter Your Email">
+        <div id="emailError" class="error-message"></div>
+    </div>
+
+    <div class= "input_control">
+        <label for="password">Password:</label>
+        <input type="password" name="password" id="password" placeholder="Enter Your password">
+        <div id="passwordError" class="error-message"></div>
+    </div>
+
+    <div class= "input_control">
+        <label for="repeat-password">Repeat Password:</label>
+        <input type="password" name="repeat_password" id="repeat-password" placeholder="Confirm Your Password">
+        <div id="password2Error" class="error-message"></div>
+    </div>
+
+    <div class= "input_control">
+         <button type="submit">SignUp </button>
+    </div>
+   
+
+    </form>
+    </div>
+
+
+
+<script type="text/javascript" src="form.js"></script>
+
+
+<!-- Questions
+ 1. why is another if condition not working
+ 2. the e.preventDefault/ tthe dialog for method
+  -->
+
+
+</body>
+</html>
